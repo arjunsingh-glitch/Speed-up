@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SpeedUp Slider</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            width: 280px; /* Increased width for better slider visibility */
+            padding: 15px;
+            text-align: center;
+        }
+        #speed-display {
+            font-size: 32px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: #1a73e8; /* Blue color for emphasis */
+        }
+        #speed-slider {
+            width: 100%;
+            margin: 15px 0;
+        }
+        .speed-range {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        #setNormal {
+            padding: 8px 15px;
+            margin-top: 10px;
+            font-size: 14px;
+            cursor: pointer;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+    <h3>Video Playback Speed Control</h3>
+
+    <div id="speed-display">1.00x</div>
+
+    <div class="speed-range">
+        <span>0.25x (Min)</span>
+        <span>4.0x (Max)</span>
+    </div>
+
+    <input type="range" 
+           id="speed-slider" 
+           min="0.25" 
+           max="4.0" 
+           value="1.0" 
+           step="0.05">
+
+    <button id="setNormal">Reset to 1.0x</button>
+
+    <script src="popup.js"></script>
+</body>
+</html>
